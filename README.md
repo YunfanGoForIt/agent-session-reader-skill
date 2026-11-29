@@ -1,4 +1,6 @@
-# Agent Session Reader
+# Agent Session Reader Skill
+
+English | [简体中文](README.zh-CN.md)
 
 Read, search, and cross-reference conversations from local AI coding agents on macOS —
 using only a session ID.
@@ -50,9 +52,12 @@ Clone the repository there:
 
 ```bash
 mkdir -p ~/.agents/skills
-git clone https://github.com/YunfanGoForIt/agent-session-reader.git \
+git clone https://github.com/YunfanGoForIt/agent-session-reader-skill.git \
   ~/.agents/skills/agent-session-reader
 ```
+
+> The GitHub repository is named `agent-session-reader-skill`, while the Skill
+> identifier and canonical directory remain `agent-session-reader`.
 
 Some agents discover `~/.agents/skills` directly. Others use their own skill directory;
 symlink the canonical copy where needed:
@@ -134,6 +139,8 @@ code, local paths, private URLs, or secrets that appeared in earlier conversatio
 
 ```text
 SKILL.md                       Agent Skill instructions
+README.md                      English guide
+README.zh-CN.md                Chinese guide
 scripts/session_reader.py      Cross-agent parser and CLI
 references/storage-map.md      Storage formats and adapter maintenance
 ```
